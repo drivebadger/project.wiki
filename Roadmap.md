@@ -1,10 +1,10 @@
 ## Update to the latest version of Kali Linux
 
-## Mobile Badger
+## [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki)
 
 - try to unify event logging between Drive Badger and Mobile Badger
 
-## "Funkcjonariusz" project
+## ["Funkcjonariusz"](https://funkcjonariusz.com/) project
 
 - finish the website translation
 - create Wiki structure and begin translating pages
