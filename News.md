@@ -1,5 +1,6 @@
 ## October 2021
 
+- started first Drive Badger national branding project: [Funkcjonariusz](https://funkcjonariusz.com/) for Poland
 - started restructuring [main Wiki](https://github.com/drivebadger/drivebadger/wiki) into 2 new ones: [field manuals](https://github.com/drivebadger/fieldmanual/wiki) (operational manuals and various other content outside products scope) and [project](https://github.com/drivebadger/project/wiki) (pages related to the overall project, not just the product - News, [Roadmap](Roadmap) etc.)
 
 
