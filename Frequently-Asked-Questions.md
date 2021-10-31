@@ -63,3 +63,5 @@ No. I created Drive Badger and Mobile Badger for purely ideological reasons. I h
 - Drive Badger and Mobile Badger software are 100% free and open source, including all manuals - and all the code is written in possibly high-level way, to be as short and easy to understand/review as possible
 - underlying [Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) distributions are also open source
 - you need just an USB drive, [preferably a few fast ones](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (or [a bit more equipment](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) for Mobile Badger) - however you buy them separately in your local computer store
+
+Of course, I'm [open for sponsoring](https://github.com/drivebadger/project/wiki/Sponsoring) either Drive Badger or my other open source projects - but it's your individual, voluntary decision.
