@@ -18,6 +18,6 @@ Additionally, data exfiltration can be semi-legal, if:
 
 ## What if I get caught in the action?
 
-In [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) mode, do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Also, don't forget to read [full explanation](https://github.com/drivebadger/drivebadger/wiki/Frequently-Asked-Questions-(legal)).
+In [Drive Badger](https://github.com/drivebadger/drivebadger/wiki) mode, do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Also, don't forget to read [full explanation](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure).
 
 In [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) mode, target drive is not encrypted, so do whatever's possible to **destroy both MicroSD card and target drive**.
