@@ -2,15 +2,10 @@
 
 Drive Badger project is a set of tools for stealth data exfiltration – which means, for **copying data from someone's computer or mobile device to external USB drive**. In most cases, without knowledge or consent of the owner.
 
-Drive Badger **project** delivers 2 separate **products**: Drive Badger and Mobile Badger.
-
-
-## What is Mobile Badger?
-
-Because of technical limitations, Drive Badger is split into 2 projects, sharing the same source code, but run in a different way:
+Because of technical limitations, Drive Badger project is split into 2 separate **products**, sharing the same [source code](https://github.com/drivebadger/drivebadger), but run in a different way:
 
 - Drive Badger is installed on [USB drive](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware), and it uses [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux), which is the distribution of Linux focused around security. It runs directly on the victim computer, detects your external drive as well as all other drives, and exfiltrates data to your USB drive.
-- Mobile Badger is installed on [your own computer (Raspberry Pi, laptop, or even desktop computer)](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware), and it uses Debian/Ubuntu/Raspbian - this separate part is meant for data exfiltration from mobile devices (Android, iPhone and many others) and USB drives, to either your [USB drive or internal memory card](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
+- Mobile Badger is installed on [your own computer (Raspberry Pi, laptop, or even desktop computer)](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware), and it uses Debian/Ubuntu/Raspbian Linux - this separate product is meant for data exfiltration from mobile devices (Android, iPhone and many others) and USB drives, to either your [USB drive or internal memory card](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
 
 
 ## Why ever use Drive Badger? This can be done manually, or by ad-hoc script.
