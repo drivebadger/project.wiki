@@ -1,6 +1,9 @@
-## What is Drive Badger?
+## What is Drive Badger project?
 
-Drive Badger is a software tool for data exfiltration – which means, for **copying data from the computer to external USB drive**.
+Drive Badger project is a set of tools for stealth data exfiltration – which means, for **copying data from someone's computer or mobile device to external USB drive**. In most cases, without knowledge or consent of the owner.
+
+Drive Badger **project** delivers 2 separate **products**: Drive Badger and Mobile Badger.
+
 
 ## What is Mobile Badger?
 
