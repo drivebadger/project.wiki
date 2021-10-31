@@ -64,4 +64,4 @@ No. I created Drive Badger and Mobile Badger for purely ideological reasons. I h
 - underlying [Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux) distributions are also open source
 - you need just an USB drive, [preferably a few fast ones](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (or [a bit more equipment](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware) for Mobile Badger) - however you buy them separately in your local computer store
 
-Of course, I'm [open for sponsoring](https://github.com/drivebadger/project/wiki/Sponsoring) either Drive Badger or my other open source projects - but it's your individual, voluntary decision.
+Of course, I'm [open for sponsoring](https://github.com/drivebadger/project/wiki/Sponsoring) either Drive Badger or [my other open source projects](https://github.com/sponsors/tomaszklim) - but it's your individual, voluntary decision, whether to donate anything.
