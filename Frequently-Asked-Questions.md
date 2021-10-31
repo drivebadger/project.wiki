@@ -51,7 +51,7 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 
 ## Can Drive Badger be used to plant evidence?
 
-While Drive Badger's main functionality is data exfiltration, it is also **able to make changes to the copied filesystem:** create files or directories, write data into them, rename, delete etc.
+While Drive Badger's main functionality is data exfiltration, it is also **able to make changes to the copied filesystem:** create files or directories, write data into them, rename, delete etc. - as long as processed drive/filesystem is writable.
 
 This feature is called [filesystem injection](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) and is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
 
