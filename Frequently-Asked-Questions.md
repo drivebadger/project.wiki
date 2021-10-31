@@ -49,6 +49,13 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 - on Linux - `smbfs`/`cifs` and `nfs` shares mounted statically in `/etc/fstab` files
 
 
+## Can Drive Badger be used to plant evidence?
+
+While Drive Badger's main functionality is data exfiltration, it is also **able to make changes to the copied filesystem:** create files or directories, write data into them, rename, delete etc.
+
+This feature is called [filesystem injection](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support) and is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
+
+
 ## Do you want any money?
 
 No. I created Drive Badger and Mobile Badger for purely ideological reasons. I have money for living, and I don't sell anything here.
