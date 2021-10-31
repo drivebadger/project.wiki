@@ -21,7 +21,7 @@ This Wiki is a part of [Drive Badger project](https://drivebadger.com/), a set o
 - mobile devices configured as mass storage (older phones, mp3 players etc.)
 - external USB drives
 - internal drives connected via USB bridge (eg. pulled from computers, where standard Drive Badger cannot be run, because [all USB ports are damaged](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(damaged-USB-ports)))
-- including [drives encrypted](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) using [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)), [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)), [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) or APFS with [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault))
+- including [drives encrypted](https://github.com/drivebadger/drivebadger/wiki/Encryption-support) using [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)), [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)), [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)) or APFS with [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)), using the same [exclusions and key configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), that are used by Drive Badger
 
 
 # Repository and Wiki structure
