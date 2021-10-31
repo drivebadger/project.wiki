@@ -28,7 +28,7 @@ Pegasus is a [very expensive](https://tinyurl.com/pegasus-vs), and therefore exc
 
 Most countries buy between 20 and 50 tracking licenses, no matter if they choose Pegasus, DevilsTongue, RCS or any other commercial solution. This fact will always limit its use only against the most dangerous criminals.
 
-**From your individual perspective** as an officer, you either are the lucky guy who has been granted access, or not. And you either can use Pegasus as your career booster, or not. **This is not your decision.**
+**From your individual perspective** as an officer, you either are the lucky guy who has been granted access, or not. And you either can use Pegasus as your career booster, or not. **In 99.9% cases, NOT. And this is not your decision.**
 
 On the contrary, Drive Badger is fully open source project. You get all the software and manuals for free. What you need, is:
 - time to read and understand everything
