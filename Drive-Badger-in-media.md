@@ -17,4 +17,4 @@
 
 ## Conferences
 
-- according to [this article](https://payload.pl/wracamy-z-calkiem-nowym-materialem/), Drive Badger will be shown on [The Hack Summit 2021](https://thehacksummit.com/) ITSEC conference, as an alternative to Pegasus project
+- Drive Badger [was shown](https://payload.pl/wracamy-z-calkiem-nowym-materialem/) during [The Hack Summit 2021](https://thehacksummit.com/) ITSEC conference, as an alternative to Pegasus project
