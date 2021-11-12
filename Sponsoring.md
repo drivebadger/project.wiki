@@ -14,7 +14,7 @@ If you want to send me some money, you can do it [directly from this page](https
 
 ## Want to send computer equipment?
 
-As you probably already know, computer [boot process](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-attack-phases) differs in various details between vendors. One of the most expensive aspects of maintaining Drive Badger project is to get [more and more computers](https://github.com/drivebadger/drivebadger/wiki/Hardware-compatibility-list) to test and discover those little details and document them [here](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting), so Drive Badger is usable not only for IT professionals.
+As you probably already know, computer [boot process](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process) differs in various details between vendors. One of the most expensive aspects of maintaining Drive Badger project is to get [more and more computers](https://github.com/drivebadger/drivebadger/wiki/Hardware-compatibility-list) to test and discover those little details and document them [here](https://github.com/drivebadger/drivebadger/wiki/Troubleshooting), so Drive Badger is usable not only for IT professionals.
 
 If you can't or don't want to send money, you can directly donate the computer equipment. Used and refurbished equipment is also welcome.
 
