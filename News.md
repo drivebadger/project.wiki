@@ -1,3 +1,8 @@
+## December 2021
+
+- finished polish translation of all documentation for Funkcjonariusz project
+
+
 ## October 2021
 
 - started first Drive Badger national branding project: [Funkcjonariusz](https://funkcjonariusz.com/) for Poland
