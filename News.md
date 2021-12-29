@@ -1,5 +1,6 @@
 ## December 2021
 
+- all Wiki pages are now mapped as articles on project pages (for both Drive Badger and Funkcjonariusz)
 - finished polish translation of all documentation for Funkcjonariusz project
 
 
