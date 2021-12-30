@@ -4,11 +4,6 @@
 
 - try to unify event logging between Drive Badger and Mobile Badger
 
-## ["Funkcjonariusz"](https://funkcjonariusz.com/) project
-
-- finish the website translation
-- create Wiki structure and begin translating pages
-
 ## Support for disk encryption schemes
 
 - HFS+ (older Mac OS)
