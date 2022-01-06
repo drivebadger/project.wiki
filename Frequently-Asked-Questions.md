@@ -36,7 +36,7 @@ On the contrary, Drive Badger is fully open source project. You get all the soft
 - some small money for the [hardware equipment](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) (everything should be available at normal computer stores)
 - trusted partner(s) with [similar badge/powers](Legal-questions) as yours (to perform [bigger](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack) operations)
 
-So you can use Drive Badger just like any other private, non-standard equipment, to improve your work results. **This is only your decision.**
+So you can use Drive Badger just like any other private, non-standard equipment, to improve your work results. **This is only [your decision](https://github.com/drivebadger/fieldmanual/wiki/Can-Drive-Badger-replace-Pegasus).**
 
 
 ## If the operation is done offline, then only the local computer is exfiltrated, right?
