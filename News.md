@@ -1,3 +1,8 @@
+## January 2022
+
+- added [deployment-scripts](https://github.com/drivebadger/deployment-scripts) repository, with initial version of Drive Badger [mass deployment](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack) tool
+
+
 ## December 2021
 
 - all Wiki pages are now mapped as articles on project pages (for both Drive Badger and Funkcjonariusz)
