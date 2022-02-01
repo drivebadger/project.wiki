@@ -1,8 +1,15 @@
-## Update to the latest version of Kali Linux
+# Our plans for near future
+
+## Finish update to the latest version of Kali Linux
 
 ## [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki)
 
+- [deployment-scripts](https://github.com/drivebadger/deployment-scripts): support at least for Raspberry Pi with Raspbian
 - try to unify event logging between Drive Badger and Mobile Badger
+
+
+
+# Do you want any of the below features? [Sponsor us...](Sponsoring)
 
 ## Support for disk encryption schemes
 
@@ -13,6 +20,11 @@
 - FreeBSD
 - possibly other *BSD
 - AIX
+
+## Support for VMware
+
+- at least generic VMFS exfiltration
+- research, if on-the-fly decompression and exfiltration of particular VHDX containers is possible
 
 ## Support for RAID and network filesystems
 
@@ -27,12 +39,21 @@
 - try to connect to protected networks
 - postpone executing all other hooks, until all drives are processed
 
-## Scripts for half-automated imaging of development versions
+## Support for hardware keys/modules and other mixed authentication methods
 
-- deploy test server
-- research: how to reliably recognize multiple SSD drives (same models!) connected to test server - by serial or what?
-- script to translate given serial or label to currently assigned device id
-- actual imaging script: dd image (if newer), create 3rd partition (if required), git checkout/pull repositories, chroot, minimal-provisioning, setup
+- first research, what is really possible and usable in real-life scenarios
+- TPM modules
+- U2F keys (Yubikey, Google Titan etc.)
+- smart cards
+- biometric devices
+- HSM modules
+- Bitlocker PIN codes
+- VeraCrypt keyfiles (alone or mixed with passwords)
+- LUKS keyfiles
+
+## Mobile Badger as additional "feature" for embedded devices
+
+- scripts for repacking external firmware (at least provided as ISO images, eg. [this](https://wiki.odroid.com/odroid_go_advance/make_sd_card))
 
 ## New hooks (if described functionality is possible)
 
@@ -40,14 +61,13 @@
 
 - rewrite Python 2.x-based code to Python 3 (or [PHP](https://www.pelock.com/products/total-commander-ftp-password-recovery))
 
-
 ### ssh keys
 
 - scan for ~/.ssh/id_rsa or other ssh private keys (parse ~/.ssh/config)
 - parse .bash_history and .zsh_history for connections using keys
 - try to find frameworks like Ansible and parse their configuration
 - use preconfigured keys from repository
-- finally, try to exfiltrate other machines via ssh:
+- finally, try to exfiltrate other machines via ssh
 
 ### passwords
 
