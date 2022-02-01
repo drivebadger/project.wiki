@@ -77,7 +77,7 @@
 
 ### passwords
 
-- look for user passwords saved in browsers
+- look for user passwords saved in browsers ([Firefox](https://github.com/Unode/firefox_decrypt), [Chrome](https://www.ired.team/offensive-security/credential-access-and-credential-dumping/reading-dpapi-encrypted-secrets-with-mimikatz-and-c++) etc.)
 - look for ftp/sftp passwords from other programs
 - look for remote MySQL/Postgres/Mongo/other credentials, to "backup" them similarly to [sf-backup](https://github.com/serverfarmer/sf-backup)
 
