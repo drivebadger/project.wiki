@@ -83,6 +83,7 @@
 
 ### others
 
+- try to adapt [DonPAPI](https://github.com/login-securite/DonPAPI)
 - look for Windows password files
 - is it possible to extract SMB share credentials from Windows?
     - how about AD environment?
