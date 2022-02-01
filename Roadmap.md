@@ -40,7 +40,7 @@
 
 ## Support for [secured-core PC](https://github.com/drivebadger/drivebadger/wiki/Incompatible-hardware#3-booting-from-usb-devices-locked-at-cpu-level) architecture
 
-## Support for hardware keys/modules and other mixed authentication methods
+## Support for hardware keys/modules and other mixed encryption methods
 
 - first research, what is really possible and usable in real-life scenarios
 - TPM modules
