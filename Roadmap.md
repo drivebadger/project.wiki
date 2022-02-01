@@ -8,7 +8,6 @@
 - try to unify event logging between Drive Badger and Mobile Badger
 
 
-
 # Do you want any of the below features? [Sponsor us...](Sponsoring)
 
 ## Support for disk encryption schemes
@@ -55,7 +54,12 @@
 
 ## Mobile Badger as additional "feature" for embedded devices
 
-- scripts for repacking external firmware (at least provided as ISO images, eg. [this](https://wiki.odroid.com/odroid_go_advance/make_sd_card))
+- scripts for repacking external firmware (at least these based on Debian or its derivative, and provided as ISO images, eg. [this one](https://wiki.odroid.com/odroid_go_advance/make_sd_card))
+
+## Integration with forensic analysis tools
+
+- scripts preparing automatic imports to Magnet AXIOM, Paraben E3, FTK Forensic Toolkit and Autopsy
+- research of Oxygen Forensic Detective and Belkasoft Evidence Center X
 
 ## New hooks (if described functionality is possible)
 
