@@ -38,7 +38,7 @@
 
 ### existing hook-wcxftp
 
-- rewrite Python 2.x-based code to Python 3
+- rewrite Python 2.x-based code to Python 3 (or [PHP](https://www.pelock.com/products/total-commander-ftp-password-recovery))
 
 
 ### ssh keys
