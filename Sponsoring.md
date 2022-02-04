@@ -34,8 +34,7 @@ All laptop models except [ones on this list](https://github.com/drivebadger/driv
 
 My postal address is:
 ```
-Tomasz Klim
-Klim Baron Business Solutions Sp. o.o.
+Tomasz Klim Payload.pl
 ul. Święty Marcin 29/8
 61-806 Poznań
 POLAND
