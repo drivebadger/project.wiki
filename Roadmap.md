@@ -13,6 +13,8 @@
 ## Support for disk encryption schemes
 
 - HFS+ (older Mac OS)
+- ESET Endpoint Encryption (previously DESlock)
+- McAfee Drive Encryption
 
 ## Support for more disk partition schemes
 
