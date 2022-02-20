@@ -1,3 +1,8 @@
+## February 2022
+
+- reworked scheme, how [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules) are divided into functional groups (and thus separate repositories) - this includes extensive changes in 3 from 8 existing repositories, and introducing 5 new ones; the new scheme makes it much easier to focus on each functional group separately
+
+
 ## January 2022
 
 - added [deployment-scripts](https://github.com/drivebadger/deployment-scripts) repository, with initial version of Drive Badger [mass deployment](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack) tool
