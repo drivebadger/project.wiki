@@ -22,11 +22,6 @@
 - possibly other *BSD
 - AIX
 
-## Support for VMware
-
-- at least generic VMFS exfiltration
-- research, if on-the-fly decompression and exfiltration of particular VHDX containers is possible
-
 ## Support for RAID and network filesystems
 
 - is it possible to assemble and exfiltrate filesystems spanning multiple drives/hosts, based on discovered data?
