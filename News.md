@@ -1,3 +1,9 @@
+## March 2022
+
+- new feature: recursive [exfiltration of virtual servers](https://github.com/drivebadger/drivebadger/wiki/Exfiltrating-virtual-servers) hosted on VMware / Hyper-V hypervisors
+- improved checking serial numbers of drives behind USB bridges
+
+
 ## February 2022
 
 - reworked scheme, how [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules) are divided into functional groups (and thus separate repositories) - this includes extensive changes in 3 from 8 existing repositories, and introducing 5 new ones; the new scheme makes it much easier to focus on each functional group separately
