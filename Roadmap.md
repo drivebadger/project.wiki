@@ -52,7 +52,7 @@
 ## Custom, preconfigured Drive Badger ISO images
 
 - online ISO setup via admin panel, then [build](https://www.kali.org/docs/development/live-build-a-custom-kali-iso/), download, and deploy using [Rufus](https://github.com/pbatard/rufus)
-- goal: no need to use Linux at all
+- goal: no need to use Linux at all (at least during setup stage)
 
 ## Mobile Badger as additional "feature" for embedded devices
 
