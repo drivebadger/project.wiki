@@ -39,6 +39,11 @@ On the contrary, Drive Badger is fully open source project. You get all the soft
 So you can use Drive Badger just like any other private, non-standard equipment, to improve your work results. **This is only [your decision](https://github.com/drivebadger/fieldmanual/wiki/Can-Drive-Badger-replace-Pegasus%3F).**
 
 
+## Are there any real-life materials showing, how Drive Badger performs?
+
+See [Cayman National: Hyper-V exfiltration case study](https://github.com/drivebadger/fieldmanual/wiki/Cayman-National-%E2%80%93-Hyper%E2%80%93V-exfiltration-case-study) - it brings the detailed performance analysis of exfiltration of big part of Cayman National bank's IT infrastructure.
+
+
 ## If the operation is done offline, then only the local computer is exfiltrated, right?
 
 Wrong. Please see [hooks](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories).
