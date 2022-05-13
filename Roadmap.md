@@ -3,7 +3,7 @@
 Do you want any of the below features? [Sponsor us...](Sponsoring)
 
 
-# Gathering information
+# Future plans - gathering information
 
 #### Finish update to the latest version of Kali Linux
 
@@ -81,7 +81,7 @@ Do you want any of the below features? [Sponsor us...](Sponsoring)
 - properly recognize drive serial numbers behind RAID controllers
 
 
-# Management and reporting
+# Future plans - management and reporting
 
 #### [Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger)
 
