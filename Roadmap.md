@@ -83,7 +83,7 @@ Do you want any of the below features? [Sponsor us...](Sponsoring)
 
 # Management and reporting
 
-#### [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki)
+#### [Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger)
 
 - [deployment-scripts](https://github.com/drivebadger/deployment-scripts): support at least for Raspberry Pi with Raspbian
 - try to unify event logging between Drive Badger and Mobile Badger
