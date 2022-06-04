@@ -5,8 +5,6 @@ Do you want any of the below features? [Sponsor us...](Sponsoring)
 
 # Future plans - gathering information
 
-#### Finish update to the latest version of Kali Linux
-
 #### Support for disk encryption schemes
 
 - HFS+ (older Mac OS)
@@ -82,6 +80,8 @@ Do you want any of the below features? [Sponsor us...](Sponsoring)
 
 
 # Future plans - management and reporting
+
+#### Keep up to date with the latest version of Kali Linux
 
 #### [Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger)
 
