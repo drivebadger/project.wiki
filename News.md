@@ -1,6 +1,7 @@
 ## June 2022
 
 - added page [Hardware problems (Asus)](https://github.com/drivebadger/drivebadger/wiki/Hardware-problems-(Asus))
+- rebuilt navigation, new header menu
 
 
 ## April 2022
